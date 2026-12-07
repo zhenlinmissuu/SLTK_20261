@@ -1,0 +1,10 @@
+# Thu muc tham khao
+BTH_x/
+
+# Tai lieu bo tro da duoc ignore trong TH02
+TH02/lythuyet_jpg/
+TH02/chuan_trinh_bay_hqtt.md
+
+# File tam Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
