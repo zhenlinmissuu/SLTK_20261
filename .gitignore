@@ -1,9 +1,15 @@
 # Thu muc tham khao
 BTH_x/
 
-# Tai lieu bo tro da duoc ignore trong TH02
-TH02/lythuyet_jpg/
+# Tai lieu bo tro va vo scan
+lythuyet_jpg/
 TH02/chuan_trinh_bay_hqtt.md
+
+# De bai Cuoi ky (tai lieu tham khao)
+Cuoi_ky/de_bai.md
+
+# Workflow ca nhan / cau hinh agent
+AGENTS.md
 
 # File tam Python / Jupyter
 .ipynb_checkpoints/
